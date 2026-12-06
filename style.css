@@ -1,0 +1,121 @@
+
+/* PlaceMantra - Online Calculator */
+
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #394867);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: rgb(3, 3, 3);
+}
+
+/* Calculator container */
+.calculator {
+    width: 350px;
+    padding: 28px;
+    border-radius: 24px;
+    background: #ffffff;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+/* Heading */
+.calculator h2 {
+    color: #243b55;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.calculator p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 70px;
+    margin-bottom: 22px;
+    padding: 12px;
+    border: 2px solid #e5eaf1;
+    border-radius: 14px;
+    background: #f1f4f9;
+    color: #243b55;
+    text-align: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Button grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11px;
+}
+
+/* Common button style */
+.buttons button {
+    height: 58px;
+    border: none;
+    border-radius: 13px;
+    background: #edf1f7;
+    color: #263b59;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Button hover effect */
+.buttons button:hover {
+    transform: translateY(-3px);
+    background: #dce5f2;
+}
+
+.buttons button:active {
+    transform: scale(0.95);
+}
+
+/* Operator buttons */
+.buttons .operator {
+    background: #dce8ff;
+    color: #2455a4;
+}
+
+/* Clear button */
+.buttons .clear {
+    background: #ffe1e1;
+    color: #d32f2f;
+}
+
+/* Equal button */
+.buttons .equal {
+    grid-column: span 2;
+    background: #2455a4;
+    color: white;
+}
+
+.buttons .equal:hover {
+    background: #173d7a;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        padding: 20px;
+    }
+}
